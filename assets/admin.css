@@ -1,0 +1,21 @@
+.gw-settings__lead { font-size: 14px; color: #50575e; }
+.gw-settings__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 440px); gap: 24px; align-items: start; }
+.gw-settings__card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 4px 20px 8px; margin-bottom: 16px; }
+.gw-settings__card h2 { margin-bottom: 4px; }
+.gw-settings__intro { color: #50575e; margin-top: 0; }
+.gw-settings__card .form-table th { width: 190px; }
+.gw-settings input[type="range"] { width: 220px; vertical-align: middle; }
+.gw-settings output { display: inline-block; min-width: 48px; font-weight: 600; }
+.gw-settings__preview { position: sticky; top: 46px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 8px; padding: 4px 20px 20px; }
+.gw-preview__article { background: #fff; border-radius: 6px; padding: 16px; font-size: 15px; line-height: 1.6; }
+.gw-preview__article p { margin: 0 0 12px; }
+.gw-tip.gw-tip--static { position: static; display: block; }
+.gw-preview__index { background: #fff; border-radius: 6px; padding: 16px; margin-top: 16px; }
+.gw-preview__index .gw-glossary__letters { position: static; }
+.gw-preview__index .gw-glossary__section ul { grid-template-columns: var(--gw-columns, repeat(auto-fill, minmax(240px, 1fr))); }
+@media (max-width: 1100px) { .gw-settings__layout { grid-template-columns: 1fr; } .gw-settings__preview { position: static; } }
+.gw-shortcodes { max-width: 760px; }
+.gw-shortcodes__card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 4px 20px 12px; margin-bottom: 16px; }
+.gw-shortcodes__row { display: flex; gap: 8px; align-items: center; }
+.gw-shortcodes__row input { flex: 1; }
+.gw-shortcodes__card label select, .gw-shortcodes__card label input { margin-left: 6px; }

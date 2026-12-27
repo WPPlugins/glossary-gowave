@@ -1,0 +1,24 @@
+/* Colours use !important on purpose: page builders such as Divi style links inside their text modules
+   with ID-level selectors, which would otherwise turn the letters and titles grey. */
+.gw-glossary__count { font-weight: 600; color: var(--gw-title, inherit) !important; }
+.gw-glossary__search { margin: 0 0 1.25em; }
+.gw-glossary__search label { display: block; font-weight: 600; margin-bottom: .35em; color: var(--gw-title, inherit) !important; }
+.gw-glossary__search input { box-sizing: border-box; width: 100%; max-width: 520px; padding: 12px 16px; border: 2px solid #d8dbe6; border-radius: 999px; font-size: 16px; }
+.gw-glossary__search input:focus { outline: none; border-color: var(--gw-heading, currentColor); }
+.gw-glossary__letters { display: flex; flex-wrap: wrap; gap: 4px; padding: 10px 0; margin-bottom: 1em; }
+.gw-glossary__letters a, .gw-glossary__letters span { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; border-radius: var(--gw-letter-radius, 8px); font-weight: 700; text-decoration: none !important; }
+.gw-glossary__letters a { background: var(--gw-letter-bg, color-mix(in srgb, currentColor 10%, transparent)) !important; color: var(--gw-letter-text, inherit) !important; }
+.gw-glossary__letters a:hover, .gw-glossary__letters a:focus-visible { background: var(--gw-heading, color-mix(in srgb, currentColor 22%, transparent)) !important; color: var(--gw-letter-text, inherit) !important; }
+.gw-glossary__letters span { color: #b5b9c8 !important; }
+.gw-glossary__letters [hidden] { display: none; }
+.gw-glossary__section { scroll-margin-top: 70px; margin-bottom: 1.5em; }
+.gw-glossary__section h3 { color: var(--gw-heading, currentColor) !important; border-bottom: 2px solid var(--gw-heading, currentColor); padding-bottom: 4px; }
+.gw-glossary__section ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: var(--gw-columns, repeat(auto-fill, minmax(240px, 1fr))); gap: 12px 24px; }
+.gw-glossary__section li { padding: 0; }
+.gw-glossary__section li > a { font-weight: 700; color: var(--gw-title, inherit) !important; }
+.gw-glossary__section li p { display: var(--gw-excerpt, block); margin: .2em 0 0; padding: 0; font-size: 14px; line-height: 1.5; color: #555 !important; }
+.gw-glossary__section li.gw-glossary__item--thumb { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; align-items: start; }
+.gw-glossary__item--thumb > a, .gw-glossary__item--thumb > p { grid-column: 2; }
+.gw-glossary__thumb { grid-column: 1; grid-row: 1 / span 2; box-sizing: border-box; width: 40px; height: 40px; margin: 0; padding: 0; border: 0; border-radius: 50%; object-fit: cover; }
+.gw-glossary__empty { font-style: italic; }
+@media (max-width: 600px) { .gw-glossary__section ul { grid-template-columns: minmax(0, 1fr); } }
